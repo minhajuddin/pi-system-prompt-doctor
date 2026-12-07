@@ -1,6 +1,8 @@
-# pi-prompt-doctor
+# pi-system-prompt-doctor
 
 Capture the system prompt your pi session actually sends, then check its health with `/prompt-doctor`.
+The package is `pi-system-prompt-doctor`; the command and local store keep the shorter
+`prompt-doctor` name.
 
 The extension is quiet by design: it writes one local capture on the first model request of a
 session and shows a single one-line notice. It never changes the prompt, the tools, or the
@@ -28,7 +30,7 @@ prompt at this point in the extension chain.
 ## Install
 
 ```bash
-pi install npm:pi-prompt-doctor
+pi install npm:pi-system-prompt-doctor
 ```
 
 From a checkout, without adding it to settings:
@@ -40,7 +42,7 @@ pi -e ./src/index.ts
 or from git:
 
 ```bash
-pi install git:github.com/minhajuddin/pi-prompt-doctor
+pi install git:github.com/minhajuddin/pi-system-prompt-doctor
 ```
 
 ## Use

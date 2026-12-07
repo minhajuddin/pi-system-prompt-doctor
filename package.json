@@ -1,17 +1,17 @@
 {
-  "name": "pi-prompt-doctor",
+  "name": "pi-system-prompt-doctor",
   "version": "0.1.0",
   "description": "Capture your pi system prompt on the session's first request and diagnose it with /prompt-doctor",
   "type": "module",
   "license": "MIT",
   "author": "Khaja Minhajuddin",
-  "homepage": "https://github.com/minhajuddin/pi-prompt-doctor#readme",
+  "homepage": "https://github.com/minhajuddin/pi-system-prompt-doctor#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/minhajuddin/pi-prompt-doctor.git"
+    "url": "git+https://github.com/minhajuddin/pi-system-prompt-doctor.git"
   },
   "bugs": {
-    "url": "https://github.com/minhajuddin/pi-prompt-doctor/issues"
+    "url": "https://github.com/minhajuddin/pi-system-prompt-doctor/issues"
   },
   "keywords": [
     "pi-package",
