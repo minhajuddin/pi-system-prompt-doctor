@@ -29,11 +29,44 @@ prompt at this point in the extension chain.
 
 ## Install
 
+### Clone into the extensions directory (no npm)
+
+Pi auto-discovers a package with a `pi.extensions` manifest inside its extensions
+directories, so a plain clone is enough — no `npm install` and no build step. The
+runtime imports come from pi itself:
+
+```bash
+mkdir -p ~/.pi/agent/extensions
+git clone https://github.com/minhajuddin/pi-system-prompt-doctor.git \
+  ~/.pi/agent/extensions/pi-system-prompt-doctor
+```
+
+Start a new session, or run `/reload` in a running one. To update:
+
+```bash
+git -C ~/.pi/agent/extensions/pi-system-prompt-doctor pull
+```
+
+then `/reload` again.
+
+For one project only, clone into `.pi/extensions/` instead; project-local extensions
+load once the project is trusted:
+
+```bash
+mkdir -p .pi/extensions
+git clone https://github.com/minhajuddin/pi-system-prompt-doctor.git \
+  .pi/extensions/pi-system-prompt-doctor
+```
+
+`npm install` is only needed for development (tests and typechecking).
+
+### npm
+
 ```bash
 pi install npm:pi-system-prompt-doctor
 ```
 
-From a checkout, without adding it to settings:
+### One-off from a checkout
 
 ```bash
 pi -e ./src/index.ts
