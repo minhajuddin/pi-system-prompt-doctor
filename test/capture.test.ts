@@ -56,6 +56,7 @@ test("buildCaptureMarkdown records metadata, section sizes and the exact prompt"
 	assert.match(markdown, /sections\s+preamble 31 B · tools 39 B/);
 	assert.ok(markdown.includes(prompt));
 	assert.match(markdown, /\| read \| Read a file \| 412 B \|/);
+	assert.match(markdown, /tools\s+1 declared · 412 B/);
 });
 
 test("buildCaptureMarkdown keeps a prompt with fences literal and escapes table cells", () => {

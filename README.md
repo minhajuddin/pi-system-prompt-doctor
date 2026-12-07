@@ -21,7 +21,9 @@ conversation.
 The capture is the **effective prompt as pi handed it to the request**, including the tool list,
 rules, documentation, `AGENTS.md`/`CLAUDE.md` project context, skills, and the cwd section.
 Provider hooks that rewrite the serialized payload (`before_provider_request`) are not reflected;
-the log header names this boundary.
+the log header names this boundary. A later-loaded extension that rewrites `context_with_system`
+messages after this handler can also change the request, so the capture records pi's assembled
+prompt at this point in the extension chain.
 
 ## Install
 
